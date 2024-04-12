@@ -26,7 +26,7 @@ For more detailed insights on how to utilize `Math.random()` effectively, resour
 4. Performance Optimization
 ![image](https://github.com/Rahul7082/java/assets/165454318/a41a1a1a-2d9a-43c7-9fe8-227c314ab13b)
 
-When it comes to optimizing performance in Java applications, leveraging `[Math Random Function](https://www.javatpoint.com/java-math-random-method)` efficiently is key. By utilizing the built-in implementation provided by Java, developers can ensure that random number generation remains swift and doesn't become a bottleneck. 
+When it comes to optimizing performance in Java applications, leveraging [Math Random Function](https://www.javatpoint.com/java-math-random-method) efficiently is key. By utilizing the built-in implementation provided by Java, developers can ensure that random number generation remains swift and doesn't become a bottleneck. 
 This ensures smooth scalability, even under heavy loads. JavaTpoint offers comprehensive resources on understanding and implementing `Math.random()` effectively, enabling developers to harness its power without sacrificing performance. 
 With performance optimization at the forefront, integrating `Math.random()` seamlessly into your Java code ensures that randomness adds value to your application without compromising speed or efficiency.
 
