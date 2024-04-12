@@ -1,5 +1,6 @@
 
 ![image](https://github.com/Rahul7082/java/assets/165454318/569c6b28-96a6-4113-bcc3-8924924936f5)
+
 In the world of Java programming, harnessing the power of `[Math.random()](https://www.javatpoint.com/java-math-random-method)` opens up a realm of possibilities. This built-in method allows developers to generate random numbers effortlessly, enhancing the versatility and efficiency of their applications. 
 Whether it's simulating game scenarios, ensuring secure communication in cryptography, or optimizing performance, `Math.random()` proves to be a valuable asset. 
 With its seamless integration into the Java Standard Library, developers can easily incorporate randomness into their projects without complexity.
@@ -24,6 +25,7 @@ For more detailed insights on how to utilize `Math.random()` effectively, resour
 
 4. Performance Optimization
 ![image](https://github.com/Rahul7082/java/assets/165454318/a41a1a1a-2d9a-43c7-9fe8-227c314ab13b)
+
 When it comes to optimizing performance in Java applications, leveraging `[Math.random()](https://www.javatpoint.com/java-math-random-method)` efficiently is key. By utilizing the built-in implementation provided by Java, developers can ensure that random number generation remains swift and doesn't become a bottleneck. 
 This ensures smooth scalability, even under heavy loads. JavaTpoint offers comprehensive resources on understanding and implementing `Math.random()` effectively, enabling developers to harness its power without sacrificing performance. 
 With performance optimization at the forefront, integrating `Math.random()` seamlessly into your Java code ensures that randomness adds value to your application without compromising speed or efficiency.
@@ -37,4 +39,6 @@ Conclusion
 The use of `Math.random()` in Java, as explored through resources like [Javatpoint](https://www.javatpoint.com/), proves to be a game-changer in programming. Its simplicity and versatility make it an invaluable tool for generating random numbers, facilitating diverse applications from game development to cryptography. 
 Moreover, `Math.random()` offers reproducibility and control, crucial for testing and debugging purposes. Leveraging its integration with the Java Standard Library ensures optimized performance without the need for additional dependencies. 
 Embracing `Math.random()` empowers developers to unlock new possibilities and elevate the quality of their code, enhancing their programming journey with Java.
+
+
 For More Info-[https://www.javatpoint.com/java-math-random-method](https://www.javatpoint.com/java-math-random-method)
