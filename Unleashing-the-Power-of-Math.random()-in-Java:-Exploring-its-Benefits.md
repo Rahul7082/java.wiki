@@ -1,13 +1,13 @@
 
 ![image](https://github.com/Rahul7082/java/assets/165454318/569c6b28-96a6-4113-bcc3-8924924936f5)
 
-In the world of Java programming, harnessing the power of `` opens up a realm of possibilities. This built-in method allows developers to generate random numbers effortlessly, enhancing the versatility and efficiency of their applications. 
+In the world of Java programming, harnessing the power of `Math.random()` opens up a realm of possibilities. This built-in method allows developers to generate random numbers effortlessly, enhancing the versatility and efficiency of their applications. 
 Whether it's simulating game scenarios, ensuring secure communication in cryptography, or optimizing performance, `Math.random()` proves to be a valuable asset. 
 With its seamless integration into the Java Standard Library, developers can easily incorporate randomness into their projects without complexity.
 Javatpoint, a renowned resource for Java enthusiasts, provides comprehensive guidance on leveraging `Math.random()` effectively, empowering developers to unlock its full potential.
 
 1. Simplicity and Ease of Use
-When it comes to generating random numbers in Java, nothing beats the simplicity and ease of use offered by `[Math.random()](https://www.javatpoint.com/java-math-random-method)`. 
+When it comes to generating random numbers in Java, nothing beats the simplicity and ease of use offered by `Math.random()'
 With just a single line of code, developers can effortlessly generate random double values between 0.0 and 1.0, making it incredibly accessible for programmers of all levels. 
 Whether you're a beginner learning the ropes of Java programming or an experienced developer looking for a quick solution, [Math Random Function](https://www.javatpoint.com/java-math-random-method) simplifies the process with its straightforward implementation. 
 For tutorials and examples on how to leverage `Math.random()` effectively, resources like Javatpoint provide comprehensive guides to help you master random number generation in Java.
@@ -26,7 +26,7 @@ For more detailed insights on how to utilize `Math.random()` effectively, resour
 4. Performance Optimization
 ![image](https://github.com/Rahul7082/java/assets/165454318/a41a1a1a-2d9a-43c7-9fe8-227c314ab13b)
 
-When it comes to optimizing performance in Java applications, leveraging `[Math.random](https://www.javatpoint.com/java-math-random-method)` efficiently is key. By utilizing the built-in implementation provided by Java, developers can ensure that random number generation remains swift and doesn't become a bottleneck. 
+When it comes to optimizing performance in Java applications, leveraging `[Math Random Function](https://www.javatpoint.com/java-math-random-method)` efficiently is key. By utilizing the built-in implementation provided by Java, developers can ensure that random number generation remains swift and doesn't become a bottleneck. 
 This ensures smooth scalability, even under heavy loads. JavaTpoint offers comprehensive resources on understanding and implementing `Math.random()` effectively, enabling developers to harness its power without sacrificing performance. 
 With performance optimization at the forefront, integrating `Math.random()` seamlessly into your Java code ensures that randomness adds value to your application without compromising speed or efficiency.
 
