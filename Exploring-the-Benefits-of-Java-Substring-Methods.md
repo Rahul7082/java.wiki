@@ -55,7 +55,7 @@ String sub = original.substring(7); // Returns "World!"
 
 In this example, `substring(7)` extracts the substring starting from index 7 (inclusive), resulting in "World!".
 
-### ** Conclusion**
+### **Conclusion**
 
 The substring method in Java, as explained through resources like [Javatpoint](https://www.javatpoint.com/substring), offers a versatile solution for efficient string manipulation. By extracting substrings based on precise indices, developers can segment strings, compose new ones, and optimize memory usage. 
 This method enables fine-grained control over string operations, enhancing the performance and readability of Java code. 
