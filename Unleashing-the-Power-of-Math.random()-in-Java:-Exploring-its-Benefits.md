@@ -40,7 +40,7 @@ One of the standout features of `Math.random()` in Java is its seamless integrat
 This integration ensures that developers can easily incorporate random number generation into their Java applications without any hassle. 
 Whether you're a beginner learning Java at Javatpoint or an experienced developer working on a complex project, you can rely on `Math.random()` as a reliable tool within the Java Standard Library.
 
-**Conclusion **
+**Conclusion**
 
 The use of `Math.random()` in Java, as explored through resources like [Javatpoint](https://www.javatpoint.com/), proves to be a game-changer in programming. Its simplicity and versatility make it an invaluable tool for generating random numbers, facilitating diverse applications from game development to cryptography. 
 Moreover, `Math.random()` offers reproducibility and control, crucial for testing and debugging purposes. Leveraging its integration with the Java Standard Library ensures optimized performance without the need for additional dependencies. 
