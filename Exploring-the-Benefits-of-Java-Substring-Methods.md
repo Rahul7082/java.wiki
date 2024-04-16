@@ -19,7 +19,7 @@ String substring(int beginIndex, int endIndex)
 - The first version takes a single argument `beginIndex`, which specifies the starting index of the substring.
 - The second version takes two arguments `beginIndex` and `endIndex`, where `beginIndex` is inclusive and `endIndex` is exclusive, indicating the range of characters to be included in the substring.
 
-**### Benefits of Java Substring Methods**
+### **Benefits of Java Substring Methods**
 
 ![image](https://github.com/Rahul7082/java/assets/165454318/f6599727-de1b-4d6b-bb45-cb186632f49e)
 
@@ -44,7 +44,7 @@ With precise index-based access, it simplifies substring extraction and enhances
 **6. Efficient Memory Usage**
    Since `substring()` shares the underlying character array of the original string, it helps in conserving memory, especially when dealing with large strings. Instead of creating separate copies of substrings, Java optimizes memory usage by referencing the same character array.
 
-**## Example Usage**
+### **Example Usage**
 
 The "substring" method in Java, as explained by Javatpoint, is a powerful tool for extracting specific parts of a string. For example, using `substring(7)` on a string "Hello, World!" returns "World!", showcasing how easily it extracts substrings based on precise index positions, simplifying string manipulation tasks.
 
@@ -55,7 +55,7 @@ String sub = original.substring(7); // Returns "World!"
 
 In this example, `substring(7)` extracts the substring starting from index 7 (inclusive), resulting in "World!".
 
-**## Conclusion**
+### ** Conclusion**
 
 The substring method in Java, as explained through resources like [Javatpoint](https://www.javatpoint.com/substring), offers a versatile solution for efficient string manipulation. By extracting substrings based on precise indices, developers can segment strings, compose new ones, and optimize memory usage. 
 This method enables fine-grained control over string operations, enhancing the performance and readability of Java code. 
