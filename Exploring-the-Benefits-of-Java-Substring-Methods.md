@@ -27,22 +27,28 @@ The [Substring Method in Java](https://www.javatpoint.com/substring), as explain
 With precise index-based access, it simplifies substring extraction and enhances overall string processing capabilities.
 
 **1. Efficient String Manipulation**
-   By using `substring()` methods, you can efficiently manipulate strings without creating unnecessary copies. Since Java strings are immutable, extracting substrings using `substring()` avoids unnecessary memory overhead by referencing the original string's character array.
+   
+By using `substring()` methods, you can efficiently manipulate strings without creating unnecessary copies. Since Java strings are immutable, extracting substrings using `substring()` avoids unnecessary memory overhead by referencing the original string's character array.
 
 **2. Substring Extraction**
-   The primary purpose of `substring()` is to extract substrings from a larger string. This is particularly useful when you need to process specific parts of a string, such as extracting a username from an email address or parsing data from a structured text.
+   
+The primary purpose of `substring()` is to extract substrings from a larger string. This is particularly useful when you need to process specific parts of a string, such as extracting a username from an email address or parsing data from a structured text.
 
 **3. String Segmentation**
-   `substring()` facilitates the segmentation of strings into smaller, manageable units. This can be helpful in scenarios like parsing CSV files, where you can extract individual fields by splitting the string based on delimiters.
+   
+`substring()` facilitates the segmentation of strings into smaller, manageable units. This can be helpful in scenarios like parsing CSV files, where you can extract individual fields by splitting the string based on delimiters.
 
 **4. Index-Based Access**
-   With `substring()`, you have precise control over the indices to specify the start and end points of the substring. This allows for fine-grained manipulation of strings based on their positions within the original string.
+   
+With `substring()`, you have precise control over the indices to specify the start and end points of the substring. This allows for fine-grained manipulation of strings based on their positions within the original string.
 
 **5. Concatenation and Composition**
-   `substring()` can be combined with other string manipulation methods to concatenate or compose strings dynamically. For instance, you can extract substrings, modify them, and concatenate them back to form a new string, enabling complex string transformations.
+   
+`substring()` can be combined with other string manipulation methods to concatenate or compose strings dynamically. For instance, you can extract substrings, modify them, and concatenate them back to form a new string, enabling complex string transformations.
 
 **6. Efficient Memory Usage**
-   Since `substring()` shares the underlying character array of the original string, it helps in conserving memory, especially when dealing with large strings. Instead of creating separate copies of substrings, Java optimizes memory usage by referencing the same character array.
+   
+Since `substring()` shares the underlying character array of the original string, it helps in conserving memory, especially when dealing with large strings. Instead of creating separate copies of substrings, Java optimizes memory usage by referencing the same character array.
 
 ### **Example Usage**
 
