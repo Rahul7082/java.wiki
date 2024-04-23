@@ -27,7 +27,7 @@ Provide a specific implementation for the overridden method in the subclass. Thi
 
 To invoke the overridden method, create an object of the subclass and call the method on that object. Java's dynamic method dispatch ensures that the appropriate version of the method is called based on the actual type of the object at runtime.
 
-### **Example Implementation**
+## **Example Implementation**
 ![programming-background-with-person-working-with-codes-computer_23-2150010136](https://github.com/Rahul7082/java/assets/165454318/b1ebfe8e-6009-4921-bf6d-9c52ecb35969)
 
 
