@@ -3,7 +3,7 @@
 
 
 
-Method overriding in Java, as explained by Javatpoint, is a crucial concept allowing a subclass to provide its own implementation of a method inherited from its superclass. This step-by-step guide simplifies the process, starting with identifying methods to override and declaring them with the `@Override` annotation. Next, developers implement customized functionality in the subclass method. Invocation of the overridden method dynamically selects the appropriate implementation based on the object's actual type. Mastering method overriding enhances code flexibility and facilitates polymorphism, essential for building robust Java applications.
+[Method Overriding in Java](https://www.javatpoint.com/method-overriding-in-java), as explained by Javatpoint, is a crucial concept allowing a subclass to provide its own implementation of a method inherited from its superclass. This step-by-step guide simplifies the process, starting with identifying methods to override and declaring them with the `@Override` annotation. Next, developers implement customized functionality in the subclass method. Invocation of the overridden method dynamically selects the appropriate implementation based on the object's actual type. Mastering method overriding enhances code flexibility and facilitates polymorphism, essential for building robust Java applications.
 
 ## **Understanding Method Overriding**
 
@@ -23,11 +23,13 @@ In the subclass, declare the overridden method using the @Override annotation. W
 
 Provide a specific implementation for the overridden method in the subclass. This implementation should tailor the behavior of the method to suit the requirements of the subclass. You can call the superclass's implementation of the method using the super keyword if needed, or completely override it with new functionality.
 
-### **Invoke Overridden Method **
+### **Invoke Overridden Method**
 
 To invoke the overridden method, create an object of the subclass and call the method on that object. Java's dynamic method dispatch ensures that the appropriate version of the method is called based on the actual type of the object at runtime.
 
 ### **Example Implementation**
+![programming-background-with-person-working-with-codes-computer_23-2150010136](https://github.com/Rahul7082/java/assets/165454318/b1ebfe8e-6009-4921-bf6d-9c52ecb35969)
+
 
 Let's illustrate method overriding with a simple example:
 class Animal {
@@ -51,4 +53,4 @@ In this example, the Dog class overrides the makeSound method of the Animal clas
 
 ## **Conclusion**
 
-Method overriding in Java is a crucial feature that empowers developers to create more flexible and modular codebases. By allowing subclasses to provide their own implementations of methods defined in their superclasses, method overriding fosters polymorphic behavior, enhancing code reusability and maintainability. With resources like Javatpoint providing comprehensive tutorials and examples, mastering method overriding becomes more accessible to Java developers of all levels. Embracing this powerful aspect of object-oriented programming not only enriches your understanding of Java but also opens doors to designing robust and adaptable software solutions.
+Method overriding in Java is a crucial feature that empowers developers to create more flexible and modular codebases. By allowing subclasses to provide their own implementations of methods defined in their superclasses, method overriding fosters polymorphic behavior, enhancing code reusability and maintainability. With resources like **[Javatpoint](https://www.javatpoint.com/)** providing comprehensive tutorials and examples, mastering method overriding becomes more accessible to Java developers of all levels. Embracing this powerful aspect of object-oriented programming not only enriches your understanding of Java but also opens doors to designing robust and adaptable software solutions.
