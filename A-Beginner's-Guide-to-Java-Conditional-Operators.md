@@ -1,4 +1,8 @@
-In the world of Java programming, understanding Java conditional operators is essential for crafting efficient and dynamic code. These operators, such as the ternary operator (? :), logical AND (&&), and logical OR (||), allow developers to make decisions based on conditions. For beginners, grasping these operators can be a stepping stone toward becoming proficient in Java. Resources like Javatpoint offer comprehensive tutorials to guide newcomers through the syntax and usage of Java conditional operators, empowering them to write cleaner and more concise code while navigating the complexities of programming logic.
+
+![Java's (1)](https://github.com/Rahul7082/java/assets/165454318/5e34dd6f-fa45-47cb-b005-05257ff5c99c)
+
+
+In the world of Java programming, understanding [Java Conditional Operators](https://www.javatpoint.com/conditional-operator-in-java) is essential for crafting efficient and dynamic code. These operators, such as the ternary operator (? :), logical AND (&&), and logical OR (||), allow developers to make decisions based on conditions. For beginners, grasping these operators can be a stepping stone toward becoming proficient in Java. Resources like [Javatpoint](https://www.javatpoint.com/) offer comprehensive tutorials to guide newcomers through the syntax and usage of Java conditional operators, empowering them to write cleaner and more concise code while navigating the complexities of programming logic.
 
 ## **Understanding Conditional Operators**
 
@@ -18,6 +22,8 @@ This operator negates the value of the expression, returning true if the express
 Example: if (!isFull) { // Code }
 
 ## **Practical Usage**
+
+![image](https://github.com/Rahul7082/java/assets/165454318/0ff9fb16-7d2b-4112-b809-3e372bf6f78e)
 
 Java conditional operators, such as the ternary operator and logical AND/OR, are extensively utilized in programming tasks. They enable developers to make decisions based on conditions, like assigning values dynamically or controlling program flow. Javatpoint provides comprehensive tutorials to master these operators for efficient Java programming.
 Conditional operators are extensively used in programming for tasks such as:
@@ -43,4 +49,4 @@ Limit the use of nested ternary operators to prevent code complexity and enhance
 
 ## **Conclusion**
 
-Mastering Java conditional operators is a crucial step for any aspiring Java developer. These operators, as explained thoroughly on JavaTpoint, offer a powerful means to control program flow and make decisions based on conditions. By understanding the syntax and practical usage of conditional operators, developers can write cleaner, more efficient code and tackle complex logic with ease. With continuous practice and exploration, programmers can harness the full potential of Java conditional operators, unlocking new possibilities in their software development journey.
+Mastering [Java Conditional Operators](https://www.javatpoint.com/conditional-operator-in-java) is a crucial step for any aspiring Java developer. These operators, as explained thoroughly on JavaTpoint, offer a powerful means to control program flow and make decisions based on conditions. By understanding the syntax and practical usage of conditional operators, developers can write cleaner, more efficient code and tackle complex logic with ease. With continuous practice and exploration, programmers can harness the full potential of Java conditional operators, unlocking new possibilities in their software development journey.
