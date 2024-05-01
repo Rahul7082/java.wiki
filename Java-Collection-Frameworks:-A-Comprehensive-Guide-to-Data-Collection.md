@@ -12,7 +12,7 @@ Understanding collections in Java is fundamental for developers navigating the i
 At JavaTpoint, a comprehensive understanding of Java's collection framework is readily accessible, empowering developers to leverage its diverse array of classes and interfaces. 
 From lists and sets to maps and queues, each collection type offers unique functionalities tailored to specific data-handling needs. Mastery of collections facilitates efficient data storage, retrieval, and iteration, laying a solid foundation for building robust and scalable Java applications.
 
-## ### **The Hierarchy of Java Collection Frameworks**
+## **The Hierarchy of Java Collection Frameworks**
 ![image](https://github.com/Rahul7082/java/assets/165454318/b8a61326-f20e-4fcc-acdb-78240ca3f429)
 
 
