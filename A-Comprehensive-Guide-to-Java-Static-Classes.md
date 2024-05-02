@@ -63,7 +63,7 @@ Restrict access to static classes and members by making them private or package-
  
 Minimize dependencies between static classes to enhance code modularity and facilitate future maintenance and refactoring.
 
-### **Use Static Import Sparingly: **
+### **Use Static Import Sparingly:**
 
 While static import statements can improve code readability by allowing direct access to static members, excessive use can lead to confusion and should be used judiciously.
 
