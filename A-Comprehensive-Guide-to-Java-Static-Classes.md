@@ -15,11 +15,11 @@ In Java, static classes, as explained by JavaTpoint, find essential roles in var
  
 Static classes are often used to define utility classes containing static methods that perform common tasks, such as mathematical calculations, string manipulation, or file handling operations. These utility classes provide a convenient way to organize related functions without the need to create instances.
 
-### **Factory Methods: **
+### **Factory Methods:**
 
 They are frequently employed in factory design patterns to encapsulate object creation logic within static methods. By using static classes as factories, developers can centralize object creation and customization, enhancing code maintainability and flexibility.
 
-### **Builder Patterns: **
+### **Builder Patterns:**
 
 Static classes play a crucial role in builder design patterns, where they are utilized to construct complex objects step by step using fluent interfaces. Builders typically consist of static inner classes responsible for assembling and configuring object instances.
 
@@ -29,19 +29,19 @@ Static classes play a crucial role in builder design patterns, where they are ut
 
 [Java Static Classes](https://www.javatpoint.com/static-function-in-java), as elucidated on platforms like Javatpoint, offer myriad benefits. They enhance code organization, simplify maintenance, and improve performance by eliminating the need for object instantiation. Additionally, static classes promote encapsulation and facilitate the creation of utility classes and design patterns like factories and builders, enhancing code modularity.
 
-### **Simplicity: **
+### **Simplicity:**
 
 Static classes simplify code organization by grouping related functionality together without the need for object instantiation.
 
-### **Encapsulation: **
+### **Encapsulation:**
 
 They encapsulate logic within a single class, promoting modular design and reducing code complexity.
 
-### **Performance: **
+### **Performance:**
 
 Since static classes do not require object creation, they can lead to improved performance by avoiding the overhead associated with instance initialization.
 
-### **Thread Safety: **
+### **Thread Safety:**
 
 Static classes are inherently thread-safe since they do not maintain state and can be accessed concurrently by multiple threads without the risk of race conditions.
 
@@ -51,11 +51,11 @@ Static classes are inherently thread-safe since they do not maintain state and c
 
 When working with Java static classes, it's essential to follow best practices for optimal code organization and maintenance. Keep classes cohesive, limit access, minimize dependencies, and use static import judiciously. For comprehensive guidance, resources like Javatpoint offer in-depth tutorials on Java static classes.
 
-### **Keep Classes Cohesive: **
+### **Keep Classes Cohesive:**
 
 Ensure that static classes have a clear purpose and contain related functionality to maintain code coherence and readability.
 
-### **Limit Access: **
+### **Limit Access:**
 
 Restrict access to static classes and members by making them private or package-private whenever possible to enforce encapsulation and prevent unintended usage.
 
