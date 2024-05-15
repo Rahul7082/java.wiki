@@ -7,11 +7,11 @@ In Java, [Converting Double Values to Strings](https://www.javatpoint.com/java-d
 
 Before diving into the methods, it's essential to understand why you might need to convert a double to a string. Some common scenarios include:
 
-Displaying Numbers: When you need to display numerical values as part of a user interface or a report, converting them to strings makes them easier to format and manipulate.
+**Displaying Numbers**: When you need to display numerical values as part of a user interface or a report, converting them to strings makes them easier to format and manipulate.
 
-String Manipulation: If you need to include numerical values in strings, such as constructing messages or concatenating data, conversion is necessary.
+**String Manipulation**: If you need to include numerical values in strings, such as constructing messages or concatenating data, conversion is necessary.
 
-Storing in Text Files: When writing data to text files or databases that accept string inputs, converting numbers to strings becomes essential.
+**Storing in Text Files**: When writing data to text files or databases that accept string inputs, converting numbers to strings becomes essential.
 
 ## **Methods of Conversion**
 
@@ -21,15 +21,21 @@ Java offers several ways to convert a double to a string. Let's explore the most
 
 The String.valueOf() method is a straightforward way to convert a double to a string. It is efficient and handles null values gracefully by returning the string "null".
 double value = 123.45;
+
 String strValue = String.valueOf(value);
+
 System.out.println(strValue); // Outputs: 123.45
+
 
 ### **2. Using Double.toString()**
 
 The Double.toString() method is another simple and effective way to convert a double to a string. It is specifically designed for this purpose.
 double value = 123.45;
+
 String strValue = Double.toString(value);
+
 System.out.println(strValue); // Outputs: 123.45
+
 
 ### **3. Using String.format()**
 
