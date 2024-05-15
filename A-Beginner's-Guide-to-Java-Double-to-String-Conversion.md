@@ -20,6 +20,7 @@ Java offers several ways to convert a double to a string. Let's explore the most
 ### **1. Using String.valueOf()**
 
 The String.valueOf() method is a straightforward way to convert a double to a string. It is efficient and handles null values gracefully by returning the string "null".
+
 double value = 123.45;
 
 String strValue = String.valueOf(value);
@@ -30,6 +31,7 @@ System.out.println(strValue); // Outputs: 123.45
 ### **2. Using Double.toString()**
 
 The Double.toString() method is another simple and effective way to convert a double to a string. It is specifically designed for this purpose.
+
 double value = 123.45;
 
 String strValue = Double.toString(value);
@@ -40,9 +42,13 @@ System.out.println(strValue); // Outputs: 123.45
 ### **3. Using String.format()**
 
 If you need more control over the formatting of the output, String.format() is an excellent choice. It allows you to specify the number of decimal places and other formatting options.
+
 double value = 123.456789;
+
 String strValue = String.format("%.2f", value);
+
 System.out.println(strValue); // Outputs: 123.46
+
 
 ### **4. Using DecimalFormat**
 
@@ -50,18 +56,28 @@ For even more advanced formatting, you can use the DecimalFormat class. This cla
 import java.text.DecimalFormat;
 
 double value = 123.456789;
+
 DecimalFormat df = new DecimalFormat("#.##");
+
 String strValue = df.format(value);
+
 System.out.println(strValue); // Outputs: 123.46
+
 
 ### **5. Using StringBuilder or StringBuffer**
 
 For performance-critical applications, especially those involving numerous concatenations, using StringBuilder or StringBuffer can be beneficial.
+
 double value = 123.45;
+
 StringBuilder sb = new StringBuilder();
+
 sb.append(value);
+
 String strValue = sb.toString();
+
 System.out.println(strValue); // Outputs: 123.45
+
 
 ## **Choosing the Right Method**
 
