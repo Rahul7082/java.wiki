@@ -61,7 +61,7 @@ Favor using interfaces (`List`, `Set`, `Map`, etc.) as reference types in declar
 
 Select collection implementations based on specific requirements (e.g., `HashSet` for fast membership checks, `ArrayList` for fast element access) to optimize performance and resource usage.
 
-### **3. Understand Iteration and Streams **
+### **3. Understand Iteration and Streams**
 
 Master iteration techniques (`for-each`, iterators) and utilize Java Streams API for functional-style operations to streamline data processing and manipulation.
 
