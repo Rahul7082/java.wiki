@@ -15,7 +15,7 @@ Lists maintain elements in a sequential order and allow duplicate elements. Exam
 
 Sets store unique elements and do not allow duplicates. Key implementations include `HashSet` and `TreeSet`, facilitating efficient membership checks and ensuring data integrity.
 
-### **3. Maps **
+### **3. Maps**
 
 Maps store key-value pairs, where each key is unique and maps to a corresponding value. `HashMap` and `TreeMap` are widely used implementations, enabling fast retrieval and modification based on keys.
 
@@ -25,11 +25,11 @@ Queues manage elements in a FIFO (First-In-First-Out) order. `LinkedList` and `P
 
 ## **Benefits of the Collections Framework**
 
-### **1. Code Reusability **
+### **1. Code Reusability**
 
 By providing a common interface and standard implementations, the framework promotes code reusability across different projects and scenarios. Developers can focus on solving business logic rather than reinventing data structures.
 
-### **2. Performance Optimization **
+### **2. Performance Optimization**
 
 The framework's implementations are optimized for various operations, such as searching, insertion, and deletion, ensuring efficient performance in different usage contexts.
 
@@ -47,13 +47,13 @@ In applications requiring efficient data storage and retrieval, such as database
 
 From sorting algorithms (e.g., merge sort using `Collections.sort()`) to graph traversals (e.g., breadth-first search using `Queue`), the framework provides foundational tools for implementing complex algorithms with ease and efficiency.
 
-### **3. Concurrent Programming **
+### **3. Concurrent Programming**
 
 Concurrent collections like `ConcurrentHashMap` and `CopyOnWriteArrayList` facilitate safe manipulation of data in multi-threaded environments, ensuring thread safety and preventing data corruption.
 
 ## **Best Practices and Tips**
 
-### **1. Use Interfaces **
+### **1. Use Interfaces**
 
 Favor using interfaces (`List`, `Set`, `Map`, etc.) as reference types in declarations and method signatures to enhance flexibility and maintainability.
 
