@@ -49,9 +49,11 @@ public static int[] sliceArray(int[] array, int start, int end) {
 
 ## **Practical Applications of Array Slicing**
 
-Data Processing: Efficiently handle large datasets by processing them in smaller chunks or segments.
-Algorithm Optimization: Implement algorithms like merge sort or quicksort that require partitioning of arrays.
-Custom Views: Create views of specific array parts for display or further manipulation without altering the original array.
+**Data Processing**: Efficiently handle large datasets by processing them in smaller chunks or segments.
+
+**Algorithm Optimization**: Implement algorithms like merge sort or quicksort that require partitioning of arrays.
+
+**Custom Views**: Create views of specific array parts for display or further manipulation without altering the original array.
 
 ## **Conclusion**
 
