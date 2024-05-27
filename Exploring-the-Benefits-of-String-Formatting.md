@@ -39,7 +39,9 @@ using System.Globalization;
 
 
 double price = 1234.56;
+
 string formattedPrice = String.Format(new CultureInfo("fr-FR"), "{0:C}", price);
+
 Console.WriteLine(formattedPrice);
 
 
