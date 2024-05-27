@@ -18,9 +18,13 @@ Here, <10 ensures that the name is left-aligned within a field of 10 characters,
 ## **2. Data Integration**
 
 String formatting allows for seamless integration of different data types into a single string. This is particularly useful when you need to combine text with numerical values, dates, or other data types. In Java, for instance, the String.format() method can be used to format strings:
+
 String name = "Bob";
+
 int age = 25;
+
 String formattedString = String.format("Name: %s, Age: %d", name, age);
+
 System.out.println(formattedString);
 
 **Output**
