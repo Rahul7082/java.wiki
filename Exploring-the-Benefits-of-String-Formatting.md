@@ -6,11 +6,15 @@ String formatting is a powerful technique that enhances the readability and orga
 ## **1. Enhanced Readability**
 
 String formatting significantly improves the readability of your code and output. When displaying data, especially in tabular or structured formats, proper alignment and spacing are essential. String formatting allows you to align columns, set specific widths for fields, and ensure consistent presentation. For example, in Python, the format() method or f-strings can be used to achieve this:
+
 name = "Alice"
+
 age = 30
+
 print(f"Name: {name:<10} Age: {age:>3}")
 
 **Output**
+
 Name: Alice      Age:  30
 
 Here, <10 ensures that the name is left-aligned within a field of 10 characters, while >3 right-aligns the age within a field of 3 characters.
