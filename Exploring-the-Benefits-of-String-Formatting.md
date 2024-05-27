@@ -37,12 +37,13 @@ String formatting is essential for applications that need to support multiple la
 using System;
 using System.Globalization;
 
+
 double price = 1234.56;
 string formattedPrice = String.Format(new CultureInfo("fr-FR"), "{0:C}", price);
 Console.WriteLine(formattedPrice);
 
 
-## **Output**
+**Output**
 
 1 234,56 €
 
