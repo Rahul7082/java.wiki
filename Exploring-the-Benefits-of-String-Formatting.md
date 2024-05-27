@@ -58,10 +58,13 @@ Using string formatting makes your code more maintainable and easier to understa
 ## **5. Precision and Control**
 
 String formatting gives you precise control over the appearance of your data. You can specify the number of decimal places for floating-point numbers, pad numbers with leading zeros, and enforce fixed-width formats. In Python, this can be achieved using format specifiers:
+
 pi = 3.141592653589793
+
 print(f"Pi to three decimal places: {pi:.3f}")
 
 **Output**
+
 Pi to three decimal places: 3.142
 
 ## **Conclusion**
