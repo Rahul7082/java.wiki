@@ -8,8 +8,11 @@ Mastering **[Exception Handling in Java](https://www.javatpoint.com/exception-ha
 One of the most common mistakes is catching general exceptions, such as `Exception` or `Throwable`. This practice can obscure the actual issue and make debugging more difficult.
 
 try {
-    // some code
+    
+// some code
+
 } catch (Exception e) {
+
     // handle exception
 }
 
@@ -18,11 +21,17 @@ try {
 
 
 try {
+
     // some code
+
 } catch (IOException e) {
+
     // handle IOException
+
 } catch (SQLException e) {
+
     // handle SQLException
+
 }
 
 ## **2. Swallowing Exceptions**
@@ -30,18 +39,26 @@ try {
 Silently catching and ignoring exceptions can lead to hidden bugs and unpredictable behavior.
 
 try {
+
     // some code
+
 } catch (IOException e) {
+
     // do nothing
 }
+
 
 
 **Avoidance**: At a minimum, log the exception. This practice helps in understanding what went wrong if an issue arises.
 
 try {
+
     // some code
+
 } catch (IOException e) {
+
     logger.error("IOException occurred", e);
+
 }
 
 
@@ -51,12 +68,19 @@ Using exceptions to control the flow of an application is inefficient and can de
 
 
 try {
+
     // some code
+
     if (someCondition) {
+
         throw new Exception("Condition met");
+
     }
+
 } catch (Exception e) {
+
     // handle control flow
+
 }
 
 
@@ -64,7 +88,9 @@ try {
 
 
 if (someCondition) {
+
     // handle condition
+
 }
 
 
@@ -74,7 +100,9 @@ Unchecked exceptions (runtime exceptions) are often favored over checked excepti
 
 
 public void readFile() {
+
     FileInputStream fis = new FileInputStream("file.txt"); // Unhandled exception
+
 }
 
 
@@ -82,9 +110,13 @@ public void readFile() {
 
 
 public void readFile() throws IOException {
+
     try (FileInputStream fis = new FileInputStream("file.txt")) {
+
         // read file
+
     }
+
 }
 
 
@@ -94,6 +126,7 @@ Creating a poor or overly complex hierarchy of custom exceptions can make error 
 
 
 class MyCustomException extends Exception {}
+
 class AnotherCustomException extends MyCustomException {}
 
 
@@ -101,8 +134,11 @@ class AnotherCustomException extends MyCustomException {}
 
 
 class MyApplicationException extends Exception {
+
     public MyApplicationException(String message) {
+
         super(message);
+
     }
 }
 
@@ -112,19 +148,33 @@ class MyApplicationException extends Exception {
 Neglecting the `finally` block or try-with-resources can result in resource leaks, as resources such as file handles or database connections are not properly closed.
 
 FileInputStream fis = null;
+
 try {
+
     fis = new FileInputStream("file.txt");
+
     // process file
+
 } catch (IOException e) {
+
     // handle exception
+
 } finally {
+
     if (fis != null) {
+
         try {
+
             fis.close();
+
         } catch (IOException e) {
+
             // handle close exception
+
         }
+
     }
+
 }
 
 
@@ -132,9 +182,13 @@ try {
 
 
 try (FileInputStream fis = new FileInputStream("file.txt")) {
+
     // process file
+
 } catch (IOException e) {
+
     // handle exception
+
 }
 
 
