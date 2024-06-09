@@ -11,14 +11,23 @@ Creational patterns focus on object creation mechanisms, aiming to create object
 Ensures a class has only one instance and provides a global point of access to it. This pattern is useful in scenarios where a single object is needed to coordinate actions across the system.
 
    public class Singleton {
+
        private static Singleton instance;
+
        private Singleton() {}
+
        public static Singleton getInstance() {
+
            if (instance == null) {
+
                instance = new Singleton();
+
            }
+
            return instance;
+
        }
+
    }
 
 
@@ -27,22 +36,37 @@ Defines an interface for creating an object, but lets subclasses alter the type 
 
 
    public interface Shape {
+
        void draw();
+
    }
+
 
    public class Circle implements Shape {
+
        public void draw() {
+
            System.out.println("Drawing Circle");
+
        }
+
    }
 
+
    public class ShapeFactory {
+
        public Shape getShape(String shapeType) {
+
            if (shapeType.equals("CIRCLE")) {
+
                return new Circle();
+
            }
+
            return null;
+
        }
+
    }
 
 
