@@ -41,7 +41,6 @@ Defines an interface for creating an object, but lets subclasses alter the type 
 
    }
 
-
    public class Circle implements Shape {
 
        public void draw() {
