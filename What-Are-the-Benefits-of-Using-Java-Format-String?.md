@@ -11,7 +11,9 @@ One of the primary advantages of using Java format strings is the improvement in
 
 
 String name = "Alice";
+
 int age = 30;
+
 String message = "Name: " + name + ", Age: " + age;
 
 **In contrast, using `String.format()`, the same operation becomes much cleaner and more readable:**
@@ -23,15 +25,21 @@ This method clearly outlines the structure of the string, making it easier for d
 ## **2. Flexibility and Power**
 
 Java format strings offer a high degree of flexibility. The `String.format()` method supports various format specifiers, allowing developers to control the output of strings in numerous ways. For example, you can format numbers, dates, and even control the width and precision of the output. This flexibility is particularly useful when dealing with user interfaces or generating reports.
+
 double price = 123.456;
+
 String formattedPrice = String.format("Price: %.2f", price);
+
 In this example, the `%.2f` specifier ensures that the price is formatted to two decimal places, providing a professional and consistent appearance.
 
 ## **3. Localization Support**
 
 Another significant benefit of using Java format strings is their support for localization. Localization is the process of adapting software to different languages and regions. The `String.format()` method can be used in conjunction with `Locale` objects to produce locale-specific output. This feature is invaluable for applications that need to support multiple languages.
+
 Locale localeFR = new Locale("fr", "FR");
+
 double number = 123456.789;
+
 String formattedNumber = String.format(localeFR, "%,d", number);
 
 
