@@ -7,24 +7,31 @@ Java was developed by Sun Microsystems (now owned by Oracle) in the mid-1990s. I
 ## **Setting Up Your Environment**
 
 Before you start coding in Java, you need to set up your development environment:
+
 **Install the JDK (Java Development Kit)**: The JDK includes the Java Runtime Environment (JRE), an interpreter/loader (Java), a compiler (javac), an archiver (jar), and documentation tools.
+
 **Choose an IDE (Integrated Development Environment)**: Popular choices include Eclipse, IntelliJ IDEA, and NetBeans. These IDEs offer features like code completion, debugging, and project management to streamline your development process.
 
 ## **Basic Concepts of Java Programming**
 
 ### **Syntax and Structure:**
+
 **Classes and Objects**: Java is object-oriented, meaning it uses classes and objects to model real-world entities. A class is a blueprint for objects, and objects are instances of classes.
+
 **Methods**: Functions in Java are called methods. They define the behavior of objects and are used to perform operations.
+
 **Variables**: Variables store data that can be used and manipulated within methods.
 
 ### **Control Flow Statements:**
 
 **Conditional Statements**: if, else if, else, and switch statements allow you to execute different code blocks based on certain conditions.
+
 **Loops**: for, while, and do-while loops enable you to execute code repeatedly based on a condition.
 
 ### **Data Types:**
 
 **Java has two types of data types**: primitive (e.g., int, char, double) and non-primitive (e.g., String, arrays, classes).
+
 **String Handling**: Strings in Java are objects that represent sequences of characters. The String class provides various methods to manipulate strings.
 
 ## **Advanced Features of Java**
@@ -32,8 +39,11 @@ Before you start coding in Java, you need to set up your development environment
 ### **Object-Oriented Programming (OOP):**
 
 **Inheritance**: Allows a new class to inherit the properties and methods of an existing class.
+
 **Polymorphism**: Enables objects to be treated as instances of their parent class rather than their actual class.
+
 **Encapsulation**: Bundles data (variables) and methods that operate on the data into a single unit or class.
+
 **Abstraction**: Hides complex implementation details and shows only the necessary features of an object.
 
 ### **Exception Handling:**
