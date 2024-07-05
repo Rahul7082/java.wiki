@@ -8,7 +8,7 @@ Java was developed by Sun Microsystems (now owned by Oracle) in the mid-1990s. I
 
 Before you start coding in Java, you need to set up your development environment:
 
-**Install the JDK (Java Development Kit)**: The JDK includes the Java Runtime Environment (JRE), an interpreter/loader (Java), a compiler (javac), an archiver (jar), and documentation tools.
+** ~Install the JDK (Java Development Kit)**: The JDK includes the Java Runtime Environment (JRE), an interpreter/loader (Java), a compiler (javac), an archiver (jar), and documentation tools.
 
 **Choose an IDE (Integrated Development Environment)**: Popular choices include Eclipse, IntelliJ IDEA, and NetBeans. These IDEs offer features like code completion, debugging, and project management to streamline your development process.
 
