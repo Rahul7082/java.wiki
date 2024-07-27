@@ -13,15 +13,19 @@ Before you can run JavaScript files, you need to have a suitable environment. He
 ## **Writing Your First JavaScript File**
 
 Now that your environment is set up, let's write a simple JavaScript file to understand how to run it.
+
 **Create a JavaScript File:** Open your text editor and create a new file named app.js.
+
 **Write JavaScript Code:** Add some basic JavaScript code to your file. For example:
 
 console.log("Hello, World!");
+
 This code uses the console.log() function to print "Hello, World!" to the console.
 
 ## **Running JavaScript in the Browser**
 
 One of the most common ways to run JavaScript is within a web browser. Here’s how you can do it:
+
 **Create an HTML File**: Create a new file named index.html in the same directory as your app.js file. Add the following code to your index.html file:
 
 <!DOCTYPE html>
@@ -63,8 +67,11 @@ You should see "Hello, World!" printed in the terminal, indicating that your Jav
 ## **Best Practices for Running JavaScript**
 
 **Keep Your Code Organized:** Use clear and descriptive filenames for your JavaScript files. Organize your code into separate files and directories based on functionality.
+
 **Use Version Control**: Implement version control using Git to track changes and collaborate with others. Platforms like GitHub make it easy to manage and share your code.
+
 **Debugging**: Use debugging tools available in your text editor or IDE, as well as browser developer tools, to troubleshoot and fix issues in your code.
+
 **Learn ES6+**: Familiarize yourself with modern JavaScript features introduced in ECMAScript 6 (ES6) and beyond. These features include let/const, arrow functions, template literals, and more.
 
 ## **Conclusion**
