@@ -27,8 +27,8 @@ Here’s a step-by-step guide:
 You can create a function that takes a Date object and the number of days to add as parameters. This function will then modify the date accordingly.
 
 `function addDays(date, days) {`
-
-    `let result = new Date(date);`
+    
+`let result = new Date(date);`
 
     `result.setDate(result.getDate() + days);`
 
