@@ -1,3 +1,6 @@
+
+![image](https://github.com/user-attachments/assets/e892472f-7d7b-47ee-a4f6-3e47bf489b26)
+
 [_**Adding Days to a Date in JavaScript**_](https://www.javatpoint.com/java-date-add-days) is essential for many applications, from scheduling events to calculating deadlines. By using the Date object and functions like setDate(), you can easily adjust dates and handle transitions across months and years. This technique ensures accurate date manipulation, whether working with simple date additions or complex scenarios involving different time zones. For a deeper understanding and additional examples of date handling in JavaScript, including how to work with various date formats, check out _**JAVATPOINT**_. They offer comprehensive guides and tutorials to help you master date operations in JavaScript.
 
 ## Understanding the JavaScript Date Object
