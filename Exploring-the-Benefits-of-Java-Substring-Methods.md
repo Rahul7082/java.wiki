@@ -1,7 +1,4 @@
-
-![image](https://github.com/Rahul7082/java/assets/165454318/60297651-2abb-4b5e-b2d3-4e6e5acc5f67)
-
-Exploring the benefits of the [Substring Method in Java](https://www.javatpoint.com/substring), available on platforms like JavaTpoint, unveils a versatile tool for efficient string manipulation. 
+Exploring the benefits of the [Substring Method in Java](https://www.tpointtech.com/substring), available on platforms like tpointtech, unveils a versatile tool for efficient string manipulation. 
 This method allows precise extraction of substrings from larger strings based on specified start and end indices. By leveraging substring methods, developers can segment strings, extract relevant data, and compose new strings dynamically. 
 Moreover, the substring method optimizes memory usage by referencing the original string's character array, enhancing performance, especially with large strings. 
 With its index-based access and seamless integration with other string manipulation methods, substring proves invaluable in simplifying complex string processing tasks.
@@ -10,7 +7,7 @@ With its index-based access and seamless integration with other string manipulat
 
 The `substring()` method in Java, a cornerstone of string manipulation, allows you to effortlessly extract portions of a string based on specified start and end indices. With its intuitive syntax, `substring()` empowers developers to precisely isolate segments of text within a larger string. 
 Whether parsing data or extracting substrings for further processing, this method provides efficient memory usage by referencing the original string's character array. 
-For comprehensive guidance on mastering the `substring()` method and its myriad applications, resources like Javatpoint offer invaluable insights into leveraging this fundamental aspect of Java string manipulation.
+For comprehensive guidance on mastering the `substring()` method and its myriad applications, resources like tpointtech offer invaluable insights into leveraging this fundamental aspect of Java string manipulation.
 
 String substring(int beginIndex)
 String substring(int beginIndex, int endIndex)
@@ -23,7 +20,7 @@ String substring(int beginIndex, int endIndex)
 
 ![image](https://github.com/Rahul7082/java/assets/165454318/f6599727-de1b-4d6b-bb45-cb186632f49e)
 
-The [Substring Method in Java](https://www.javatpoint.com/substring), as explained by resources like Javatpoint, offers valuable benefits for string manipulation. It efficiently extracts specific portions of a string, aiding in tasks like parsing data or segmenting text. 
+The [Substring Method in Java](https://www.tpointtech.com/substring), as explained by resources like tpointtech, offers valuable benefits for string manipulation. It efficiently extracts specific portions of a string, aiding in tasks like parsing data or segmenting text. 
 With precise index-based access, it simplifies substring extraction and enhances overall string processing capabilities.
 
 **1. Efficient String Manipulation**
@@ -52,7 +49,7 @@ Since `substring()` shares the underlying character array of the original string
 
 ### **Example Usage**
 
-The "substring" method in Java, as explained by Javatpoint, is a powerful tool for extracting specific parts of a string. For example, using `substring(7)` on a string "Hello, World!" returns "World!", showcasing how easily it extracts substrings based on precise index positions, simplifying string manipulation tasks.
+The "substring" method in Java, as explained by tpointtech, is a powerful tool for extracting specific parts of a string. For example, using `substring(7)` on a string "Hello, World!" returns "World!", showcasing how easily it extracts substrings based on precise index positions, simplifying string manipulation tasks.
 
 Let's illustrate the usage of `substring()` with a simple example:
 
@@ -63,8 +60,8 @@ In this example, `substring(7)` extracts the substring starting from index 7 (in
 
 ### **Conclusion**
 
-The substring method in Java, as explained through resources like [Javatpoint](https://www.javatpoint.com/substring), offers a versatile solution for efficient string manipulation. By extracting substrings based on precise indices, developers can segment strings, compose new ones, and optimize memory usage. 
+The substring method in Java, as explained through resources like [tpointtech](https://www.tpointtech.com/substring), offers a versatile solution for efficient string manipulation. By extracting substrings based on precise indices, developers can segment strings, compose new ones, and optimize memory usage. 
 This method enables fine-grained control over string operations, enhancing the performance and readability of Java code. 
-With a clear understanding of substring methods and resources like Javatpoint for guidance, developers can streamline their string processing logic and create more robust and efficient Java applications.
+With a clear understanding of substring methods and resources like tpointtech for guidance, developers can streamline their string processing logic and create more robust and efficient Java applications.
 
-For More Info- [https://www.javatpoint.com/substring](https://www.javatpoint.com/substring)
+For More Info- [https://www.tpointtech.com/substring](https://www.tpointtech.com/substring)
