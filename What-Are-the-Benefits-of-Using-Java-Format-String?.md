@@ -1,6 +1,3 @@
-
-![image](https://github.com/Rahul7082/java/assets/165454318/852607b7-c602-4f37-af1a-fd96f8b4328a)
-
 Using Java format strings offers several benefits, enhancing the readability and maintainability of your code. By replacing cumbersome string concatenations with a cleaner, more structured approach, [Java Format Strings](https://www.tpointtech.com/java-string-format) make your code easier to understand and modify. 
 This is particularly useful when dealing with complex outputs, as it reduces the risk of errors. 
 Additionally, format strings improve the consistency of output formatting, ensuring that data is presented uniformly. For a comprehensive guide on using Java format strings, you can refer to resources like [tpointtech](https://www.tpointtech.com/), which provide detailed explanations and examples.
