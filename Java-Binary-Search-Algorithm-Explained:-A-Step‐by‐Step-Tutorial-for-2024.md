@@ -1,7 +1,4 @@
-
-![image](https://github.com/Rahul7082/java/assets/165454318/a369d081-0565-48f9-877e-9ee2f2042182)
-
-The binary search algorithm is an efficient method for finding elements in a sorted array, drastically reducing search time compared to linear search. Our step-by-step tutorial on "[Java Binary Search Algorithm](https://www.javatpoint.com/binary-search-in-java) Explained: A Step-by-Step Tutorial for 2024" helps you master this essential technique. By leveraging divide and conquer principles, binary search swiftly narrows down the search interval. For a detailed guide on implementing binary search in Java, including practical examples and explanations, resources like **[JAVATPOINT](https://www.javatpoint.com/)** offer excellent tutorials to enhance your understanding and coding skills in binary search java.
+The binary search algorithm is an efficient method for finding elements in a sorted array, drastically reducing search time compared to linear search. Our step-by-step tutorial on "[Java Binary Search Algorithm](https://www.tpointtech.com/binary-search-in-java) Explained: A Step-by-Step Tutorial for 2024" helps you master this essential technique. By leveraging divide and conquer principles, binary search swiftly narrows down the search interval. For a detailed guide on implementing binary search in Java, including practical examples and explanations, resources like **[tpointtech](https://www.tpointtech.com/)** offer excellent tutorials to enhance your understanding and coding skills in binary search java.
 
 ## **Introduction to Binary Search**
 
@@ -107,4 +104,4 @@ public class BinarySearch {
 
 ## **Conclusion**
 
-The [Binary Search Algorithm](https://www.javatpoint.com/binary-search-in-java) is a highly efficient method for locating elements within a sorted array, drastically reducing search time with a time complexity of O(log n). By mastering binary search in Java, you can optimize your code and enhance the performance of your applications. For those looking to delve deeper into binary search Java techniques, comprehensive tutorials and examples are available on platforms like JAVATPOINT. These resources provide detailed explanations and practical insights, ensuring you can implement and utilize binary search effectively in your projects.
+The [Binary Search Algorithm](https://www.tpointtech.com/binary-search-in-java) is a highly efficient method for locating elements within a sorted array, drastically reducing search time with a time complexity of O(log n). By mastering binary search in Java, you can optimize your code and enhance the performance of your applications. For those looking to delve deeper into binary search Java techniques, comprehensive tutorials and examples are available on platforms like tpointtech. These resources provide detailed explanations and practical insights, ensuring you can implement and utilize binary search effectively in your projects.
