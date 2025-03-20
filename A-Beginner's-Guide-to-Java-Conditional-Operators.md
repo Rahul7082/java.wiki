@@ -1,7 +1,3 @@
-![](https://www.google.com/imgres?q=tpointtech&imgurl=https%3A%2F%2Fimages.click.in%2Fclassifieds%2Fimages%2F72%2F12_03_2025_23_29_05_caa6dcf10b94b81ca6881f0300e5b9ce_zlgmjbeq2x.png&imgrefurl=https%3A%2F%2Fwww.click.in%2Fnoida%2Fadvancejavatraining-noidadelhi-ghaziabad-tpointtech-c72-v55121100&docid=bsRA6vkIJy7xCM&tbnid=FLyfNz2q1YliqM&vet=12ahUKEwjg64mpwpiMAxUQTGwGHYRbNY4QM3oFCIUBEAA..i&w=563&h=375&hcb=2&itg=1&ved=2ahUKEwjg64mpwpiMAxUQTGwGHYRbNY4QM3oFCIUBEAA)
-![Java's (1)](https://github.com/Rahul7082/java/assets/165454318/5e34dd6f-fa45-47cb-b005-05257ff5c99c)
-
-
 In the world of Java programming, understanding [Java Conditional Operators](https://www.tpointtech.com/conditional-operator-in-java) is essential for crafting efficient and dynamic code. These operators, such as the ternary operator (? :), logical AND (&&), and logical OR (||), allow developers to make decisions based on conditions. For beginners, grasping these operators can be a stepping stone toward becoming proficient in Java. Resources like [tpointtech](https://www.tpointtech.com/) offer comprehensive tutorials to guide newcomers through the syntax and usage of Java conditional operators, empowering them to write cleaner and more concise code while navigating the complexities of programming logic.
 
 ## **Understanding Conditional Operators**
