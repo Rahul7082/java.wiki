@@ -1,9 +1,9 @@
 
 ![image](https://github.com/Rahul7082/java/assets/165454318/852607b7-c602-4f37-af1a-fd96f8b4328a)
 
-Using Java format strings offers several benefits, enhancing the readability and maintainability of your code. By replacing cumbersome string concatenations with a cleaner, more structured approach, [Java Format Strings](https://www.javatpoint.com/java-string-format) make your code easier to understand and modify. 
+Using Java format strings offers several benefits, enhancing the readability and maintainability of your code. By replacing cumbersome string concatenations with a cleaner, more structured approach, [Java Format Strings](https://www.tpointtech.com/java-string-format) make your code easier to understand and modify. 
 This is particularly useful when dealing with complex outputs, as it reduces the risk of errors. 
-Additionally, format strings improve the consistency of output formatting, ensuring that data is presented uniformly. For a comprehensive guide on using Java format strings, you can refer to resources like [JAVATPOINT](https://www.javatpoint.com/), which provide detailed explanations and examples.
+Additionally, format strings improve the consistency of output formatting, ensuring that data is presented uniformly. For a comprehensive guide on using Java format strings, you can refer to resources like [tpointtech](https://www.tpointtech.com/), which provide detailed explanations and examples.
 
 ## **1. Enhanced Readability**
 
@@ -59,5 +59,5 @@ Using Java format strings can significantly reduce the amount of code needed for
 
 ## **Conclusion**
 
-Leveraging Java format strings offers developers a streamlined approach to formatting strings, enhancing both code clarity and maintainability. This feature, extensively covered by resources like [JAVATPOINT](https://www.javatpoint.com/), simplifies complex string manipulations by allowing variables to be neatly inserted into predefined templates using placeholders like `%s` for strings and `%d` for integers. 
+Leveraging Java format strings offers developers a streamlined approach to formatting strings, enhancing both code clarity and maintainability. This feature, extensively covered by resources like [tpointtech](https://www.tpointtech.com/), simplifies complex string manipulations by allowing variables to be neatly inserted into predefined templates using placeholders like `%s` for strings and `%d` for integers. 
 By adopting format strings, developers can write cleaner code that is easier to understand and modify, promoting efficient software development practices in Java programming.
